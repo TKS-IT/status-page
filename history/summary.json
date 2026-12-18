@@ -13,7 +13,7 @@
     "time": 711,
     "timeDay": 810,
     "timeWeek": 807,
-    "timeMonth": 858,
+    "timeMonth": 857,
     "timeYear": 766,
     "dailyMinutesDown": {
       "2026-01-29": 29,
@@ -109,7 +109,7 @@
     "time": 480,
     "timeDay": 458,
     "timeWeek": 479,
-    "timeMonth": 474,
+    "timeMonth": 473,
     "timeYear": 521,
     "dailyMinutesDown": {
       "2026-06-04": 508,
@@ -140,7 +140,7 @@
     "time": 258,
     "timeDay": 225,
     "timeWeek": 219,
-    "timeMonth": 237,
+    "timeMonth": 234,
     "timeYear": 253,
     "dailyMinutesDown": {
       "2026-01-03": 33,
@@ -172,7 +172,7 @@
     "time": 465,
     "timeDay": 340,
     "timeWeek": 429,
-    "timeMonth": 436,
+    "timeMonth": 432,
     "timeYear": 492,
     "dailyMinutesDown": {
       "2026-01-03": 33,
@@ -205,7 +205,7 @@
     "time": 167,
     "timeDay": 228,
     "timeWeek": 216,
-    "timeMonth": 220,
+    "timeMonth": 218,
     "timeYear": 186,
     "dailyMinutesDown": {
       "2026-01-03": 33,
@@ -237,7 +237,7 @@
     "time": 1324,
     "timeDay": 1123,
     "timeWeek": 1428,
-    "timeMonth": 1443,
+    "timeMonth": 1457,
     "timeYear": 1324,
     "dailyMinutesDown": {
       "2026-07-13": 279,
@@ -262,7 +262,7 @@
     "time": 658,
     "timeDay": 604,
     "timeWeek": 648,
-    "timeMonth": 643,
+    "timeMonth": 648,
     "timeYear": 658,
     "dailyMinutesDown": {
       "2026-08-03": 62,
@@ -286,7 +286,7 @@
     "time": 1884,
     "timeDay": 2019,
     "timeWeek": 2203,
-    "timeMonth": 2028,
+    "timeMonth": 2020,
     "timeYear": 1878,
     "dailyMinutesDown": {
       "2026-07-01": 271,
@@ -347,17 +347,17 @@
     "url": "https://www.tkschecksusa.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.tkschecksusa.com.ico",
     "slug": "tks-us-corporate-website",
-    "status": "down",
-    "uptime": "99.54%",
-    "uptimeDay": "95.07%",
-    "uptimeWeek": "95.37%",
-    "uptimeMonth": "93.62%",
-    "uptimeYear": "98.30%",
-    "time": 2973,
-    "timeDay": 3115,
-    "timeWeek": 2880,
-    "timeMonth": 3272,
-    "timeYear": 2976,
+    "status": "up",
+    "uptime": "99.52%",
+    "uptimeDay": "75.01%",
+    "uptimeWeek": "92.50%",
+    "uptimeMonth": "93.23%",
+    "uptimeYear": "98.24%",
+    "time": 2972,
+    "timeDay": 2697,
+    "timeWeek": 2820,
+    "timeMonth": 3237,
+    "timeYear": 2974,
     "dailyMinutesDown": {
       "2025-12-27": 40,
       "2025-12-30": 94,
@@ -444,7 +444,7 @@
       "2026-12-10": 428,
       "2026-12-09": 986,
       "2026-12-16": 396,
-      "2026-12-18": 71
+      "2026-12-18": 360
     }
   }
 ]
