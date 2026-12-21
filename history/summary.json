@@ -169,7 +169,7 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.58%",
-    "time": 465,
+    "time": 456,
     "timeDay": 458,
     "timeWeek": 383,
     "timeMonth": 418,
@@ -277,15 +277,15 @@
     "url": "https://tksauditor.com",
     "icon": "https://icons.duckduckgo.com/ip3/tksauditor.com.ico",
     "slug": "tks-corporate-website",
-    "status": "down",
+    "status": "up",
     "uptime": "99.44%",
-    "uptimeDay": "30.26%",
-    "uptimeWeek": "70.60%",
-    "uptimeMonth": "93.23%",
-    "uptimeYear": "97.96%",
-    "time": 1885,
-    "timeDay": 2219,
-    "timeWeek": 2195,
+    "uptimeDay": "30.30%",
+    "uptimeWeek": "68.85%",
+    "uptimeMonth": "92.83%",
+    "uptimeYear": "97.93%",
+    "time": 1886,
+    "timeDay": 2123,
+    "timeWeek": 2179,
     "timeMonth": 2024,
     "timeYear": 1876,
     "dailyMinutesDown": {
@@ -340,7 +340,8 @@
       "2026-12-14": 485,
       "2026-12-16": 380,
       "2026-12-19": 533,
-      "2026-12-20": 832
+      "2026-12-20": 1004,
+      "2026-12-21": 4
     }
   },
   {
@@ -348,16 +349,16 @@
     "url": "https://www.tkschecksusa.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.tkschecksusa.com.ico",
     "slug": "tks-us-corporate-website",
-    "status": "down",
-    "uptime": "99.48%",
-    "uptimeDay": "51.57%",
-    "uptimeWeek": "82.33%",
-    "uptimeMonth": "92.71%",
-    "uptimeYear": "98.07%",
-    "time": 2974,
-    "timeDay": 3085,
-    "timeWeek": 3170,
-    "timeMonth": 3210,
+    "status": "up",
+    "uptime": "99.47%",
+    "uptimeDay": "39.34%",
+    "uptimeWeek": "80.58%",
+    "uptimeMonth": "92.30%",
+    "uptimeYear": "98.04%",
+    "time": 2973,
+    "timeDay": 2926,
+    "timeWeek": 3123,
+    "timeMonth": 3193,
     "timeYear": 2977,
     "dailyMinutesDown": {
       "2025-12-31": 100,
@@ -445,7 +446,8 @@
       "2026-12-16": 396,
       "2026-12-18": 360,
       "2026-12-19": 327,
-      "2026-12-20": 698
+      "2026-12-20": 870,
+      "2026-12-21": 4
     }
   }
 ]
